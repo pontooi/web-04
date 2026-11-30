@@ -1,0 +1,47 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 04 (20 QUESTÕES)
+Data: 30/11/2026, 13:58:53
+Acertos: 18 | Erros: 2 | Em branco: 0
+Aproveitamento: 90% • Pontuação: 2720 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: É o processo de descobrir, documentar e validar o que o sistema precisa fazer, garantindo que o produto atenda às necess
+Q02: [ACERTO] — 2. Verdadeiro ou Falso
+      Resposta dada: Verdadeiro
+Q03: [ACERTO] — 3. Múltiplas Respostas
+      Resposta dada: O sistema deve responder em até 2 segundos. | O sistema deve criptografar as senhas dos usuários. | O sistema deve funci
+Q04: [ACERTO] — 4. Resposta Digitada
+      Resposta dada: MoSCoW
+Q05: [ACERTO] — 5. Resposta Numérica
+      Resposta dada: 12
+Q06: [ERRO] — 6. Ordenação
+      Resposta dada: 1. Identificar stakeholders → 2. Coletar necessidades e requisitos → 3. Documentar requisitos → 4. Analisar e priorizar 
+Q07: [ACERTO] — 7. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q08: [ACERTO] — 8. Classificação
+      Resposta dada: "Checar se o requisito está cla..." → Verificação ✓ | "Confirmar se o requisito é tes..." → Verificação ✓ | "Confirmar s
+Q09: [ACERTO] — 9. Completar Lacunas
+      Resposta dada: rastreabilidade
+Q10: [ACERTO] — 10. Hotspot
+      Resposta dada: Diagrama de Estados
+Q11: [ACERTO] — 11. Caça ao Erro
+      Resposta dada: Linha 3: "Requisitos são priorizados uma única vez no início e nunca m..."
+Q12: [ACERTO] — 12. Múltipla Escolha
+      Resposta dada: Substituem o documento detalhado por histórias curtas em backlog, MAS mantêm documentação complementar (ADRs, wikis, con
+Q13: [ACERTO] — 13. Múltiplas Respostas
+      Resposta dada: Adaptar a linguagem ao público (técnico e não técnico). | Realizar reuniões regulares de acompanhamento. | Praticar escu
+Q14: [ERRO] — 14. Resposta Numérica
+      Resposta dada: 12 (esperado: 18)
+Q15: [ACERTO] — 15. Verdadeiro ou Falso
+      Resposta dada: Verdadeiro
+Q16: [ACERTO] — 16. Múltipla Escolha
+      Resposta dada: Requisitos importantes ficam de fora e aparecem só no final, gerando retrabalho e risco de insatisfação.
+Q17: [ACERTO] — 17. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q18: [ACERTO] — 18. Classificação
+      Resposta dada: "Descrição detalhada com priori..." → Documentação ✓ | "Histórico de versões e aprovaç..." → Documentação ✓ | "Wireframe
+Q19: [ACERTO] — 19. Caça ao Erro
+      Resposta dada: Linha 4: "A validação só precisa ocorrer depois que o sistema está 100..."
+Q20: [ACERTO] — 20. Múltipla Escolha
+      Resposta dada: 'Como um membro da equipe, eu quero criar tarefas com descrição, prazo e prioridade, para acompanhar o progresso.'
+====================================================
